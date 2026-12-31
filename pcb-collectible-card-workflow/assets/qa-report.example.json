@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "visual": {
+    "clarity_pass": true,
+    "identity_pass": true,
+    "text_exact": true,
+    "layout_pass": true,
+    "front_approved": true,
+    "back_approved": true,
+    "issues": []
+  },
+  "manufacturing": {
+    "min_line_width_mm": 0.18,
+    "board_edge_clearance_mm": 0.6,
+    "gold_percent": 13.6,
+    "gold_budget_pass": true,
+    "outline_closed": true,
+    "holes_verified": true,
+    "back_orientation_verified": true,
+    "gerber_verified": false
+  },
+  "eda": {
+    "project_saved": true,
+    "layer_counts": {
+      "1": 12,
+      "2": 8,
+      "3": 30,
+      "4": 18,
+      "5": 12,
+      "6": 8
+    },
+    "drc_count": 0,
+    "screenshot_reviewed": true
+  },
+  "remaining_risks": [
+    "Factory CAM review may adjust line widths, mask openings or annular rings."
+  ]
+}
